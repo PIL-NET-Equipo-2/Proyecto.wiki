@@ -10,7 +10,7 @@ https://pil-net-equipo-2.github.io/Proyecto/
 * Flavio Saldaña
 * Gaspar Bosch
 * Elias Zarate
-* Diego Guzmán
+* Diego Guzmán - Scrum Master
 
 ## Product Backlog
 https://docs.google.com/spreadsheets/d/1Q3h0q6VT1T9Atd3LinzFbyQVNZ9G3JzJ/edit?amp;ouid=111966157345179361081&amp;rtpof=true&amp;sd=true&amp;usp=embed_facebook#gid=1014978083
