@@ -1,5 +1,8 @@
 # PIL.NET grupo 2
 
+## Deploy
+https://pil-net-equipo-2.github.io/Proyecto/
+
 ## Integrantes
 * Felipe Primo Rivera
 * Santiago Clemenzi
