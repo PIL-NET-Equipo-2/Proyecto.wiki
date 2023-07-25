@@ -1,0 +1,21 @@
+# PIL.NET grupo 2
+
+## Integrantes
+* Felipe Primo Rivera
+* Santiago Clemenzi
+* Clarisa Negro
+* Flavio Saldaña
+* Gaspar Bosch
+* Elias Zarate
+* Diego Guzmán
+
+## Product Backlog
+https://docs.google.com/spreadsheets/d/1Q3h0q6VT1T9Atd3LinzFbyQVNZ9G3JzJ/edit?amp;ouid=111966157345179361081&amp;rtpof=true&amp;sd=true&amp;usp=embed_facebook#gid=1014978083
+
+## Sprint 01 Backlog
+https://docs.google.com/spreadsheets/d/16HPiOwFbIs1dYhsqmZrVVeSViZOB_W-q/edit?amp;ouid=111966157345179361081&amp;rtpof=true&amp;sd=true&amp;usp=embed_facebook#gid=1106232971
+
+## Workflow
+Pull Request Workflow
+
+
