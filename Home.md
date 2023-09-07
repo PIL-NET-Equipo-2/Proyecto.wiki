@@ -1,5 +1,17 @@
 # PIL.NET grupo 2
 
+## Sprint 02
+
+## Slides
+https://docs.google.com/presentation/d/14_unO9rF7y1oLB9vKGLNMWkuhPRPAoiupF5AavL2bEI/edit?usp=sharing
+
+## Sprint 02 Backlog
+https://github.com/orgs/PIL-NET-Equipo-2/projects/1
+
+
+
+## Sprint 01
+
 ## Deploy
 https://pil-net-equipo-2.github.io/Proyecto/
 
