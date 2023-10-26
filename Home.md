@@ -6,6 +6,13 @@ https://docs.google.com/presentation/d/1ZsNTZgyCcFTBWQQdoqWs2Yg6EFq1N-jLBqmMuUJz
 ## Sprint 03 Backlog
 https://github.com/orgs/PIL-NET-Equipo-2/projects/1
 
+## Integrantes
+* Felipe Primo Rivera - Scrum Master
+* Santiago Clemenzi
+* Gaspar Bosch
+* Diego Arias Rojo
+* Diego Guzmán - Scrum Master
+
 ## Sprint 02
 ## Slides
 https://docs.google.com/presentation/d/14_unO9rF7y1oLB9vKGLNMWkuhPRPAoiupF5AavL2bEI/edit?usp=sharing
