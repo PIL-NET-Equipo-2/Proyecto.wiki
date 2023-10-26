@@ -21,10 +21,8 @@ https://pil-net-equipo-2.github.io/Proyecto/
 ## Integrantes
 * Felipe Primo Rivera
 * Santiago Clemenzi
-* Clarisa Negro
-* Flavio Saldaña
 * Gaspar Bosch
-* Elias Zarate
+* Diego Arias Rojo
 * Diego Guzmán - Scrum Master
 
 ## Product Backlog
